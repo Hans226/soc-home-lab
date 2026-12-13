@@ -226,3 +226,6 @@ __marimo__/
 *.vdi
 *.vmdk
 *.iso
+
+my_*.xml
+*.evtx
